@@ -1,0 +1,5 @@
+*.html linguist-detectable
+*.css linguist-detectable
+*.js linguist-detectable
+*.rs linguist-detectable
+js/logic-wasm.js linguist-generated
