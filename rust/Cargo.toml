@@ -1,0 +1,18 @@
+[package]
+name = "site-logic"
+version = "1.0.0"
+edition = "2021"
+license-file = "../LICENSE"
+publish = false
+default-run = "pack"
+
+[lib]
+name = "site_logic"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
